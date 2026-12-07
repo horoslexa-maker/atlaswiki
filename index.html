@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff"><meta name="description" content="AtlasWiki — the home of fan-powered knowledge and communities.">
+  <title>AtlasWiki — Explore, create, share</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <button class="icon-btn mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+  <a class="brand" href="#home" aria-label="AtlasWiki home"><span class="brand-symbol">A</span><span class="brand-word">ATLAS<span>WIKI</span></span></a>
+  <nav class="main-nav"><a class="active" href="#home">Explore</a><a href="#discover">Discover</a><a href="#create">Create a wiki</a></nav>
+  <form class="header-search" id="globalSearch"><span>⌕</span><input id="searchInput" type="search" placeholder="Search AtlasWiki" autocomplete="off"><kbd>↵</kbd></form>
+  <div class="header-actions" id="headerActions"><button class="login-link" id="loginBtn">Log in</button><button class="primary small" id="signupBtn">Sign up</button></div>
+</header>
+<div class="page-shell">
+  <aside class="left-rail" id="leftRail">
+    <div class="rail-label">EXPLORE</div><a class="rail-link selected" href="#home"><span>⌂</span> Home</a><a class="rail-link" href="#discover"><span>▦</span> All wikis</a><a class="rail-link" href="#topics"><span>◈</span> Topics</a>
+    <div class="rail-divider"></div><div class="rail-label">YOUR ATLAS</div><a class="rail-link" href="#my-wikis" id="myWikisLink"><span>▤</span> My wikis</a><a class="rail-link" href="#recent"><span>◷</span> Recently viewed</a>
+    <div class="rail-promo"><div class="promo-orbit">✦</div><b>Your world deserves a wiki.</b><p>Bring your community together and build a knowledge hub.</p><button id="railCreate">Start a wiki <span>↗</span></button></div>
+    <div class="rail-bottom">About AtlasWiki <span>·</span> Help <span>·</span> Guidelines<br><small>© 2026 AtlasWiki</small></div>
+  </aside>
+  <main id="appMain" class="main-content">
+    <section id="homeView" class="view">
+      <div class="hero-panel"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> THE COMMUNITY KNOWLEDGE PLATFORM</div><h1>Every world has<br>a <em>story.</em></h1><p>Explore the things you love. Find your people. Build a place where every detail belongs.</p><form class="hero-search" id="heroSearch"><span>⌕</span><input id="heroSearchInput" placeholder="What are you looking for?" autocomplete="off"><button type="submit">Search</button></form><div class="search-hints">Trending: <a href="#search/Dragon Ball">Dragon Ball</a><a href="#search/Anime">Anime</a><a href="#search/Gaming">Gaming</a></div></div><div class="hero-visual" aria-hidden="true"><div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div><div class="hero-globe"><span>A</span></div><div class="float-note note-one"><span class="note-icon">✧</span><div><b>Explore more</b><small>Find your next favorite</small></div></div><div class="float-note note-two"><span class="note-icon">◈</span><div><b>Build together</b><small>Made by the community</small></div></div><div class="hero-star star-a">✦</div><div class="hero-star star-b">✧</div></div></div>
+      <section class="content-section topic-section" id="topics"><div class="section-head"><div><div class="section-kicker">PICK YOUR INTEREST</div><h2>Explore by topic</h2></div><a class="subtle-link" href="#discover">All topics <span>→</span></a></div><div class="topic-row">
+        <a href="#search/Anime" class="topic-tile anime"><span class="topic-art">ア</span><b>Anime</b><small>Series, characters & lore</small></a><a href="#search/Gaming" class="topic-tile gaming"><span class="topic-art">⌘</span><b>Gaming</b><small>Worlds, guides & quests</small></a><a href="#search/Movies" class="topic-tile movies"><span class="topic-art">▣</span><b>Movies & TV</b><small>Stories on every screen</small></a><a href="#search/Comics" class="topic-tile comics"><span class="topic-art">✦</span><b>Comics</b><small>Heroes, villains & more</small></a><a href="#search/Books" class="topic-tile books"><span class="topic-art">▤</span><b>Books</b><small>Worlds between the pages</small></a><a href="#search/More" class="topic-tile more"><span class="topic-art">✿</span><b>More</b><small>All the things you love</small></a>
+      </div></section>
+      <section class="content-section" id="discover"><div class="section-head"><div><div class="section-kicker">COMMUNITY SPOTLIGHT</div><h2>Wikis worth exploring</h2><p class="section-desc">Discover knowledge made better by fans, for fans.</p></div><a class="subtle-link" href="#all-wikis">Browse all wikis <span>→</span></a></div><div class="wiki-grid" id="wikiGrid"><div class="loading">Loading communities…</div></div></section>
+      <section class="editorial-strip"><div class="editorial-icon">✧</div><div><div class="section-kicker">YOUR KNOWLEDGE. YOUR COMMUNITY.</div><h2>Don't just follow a fandom. Help build it.</h2><p>Create a wiki, invite contributors, and make the ultimate home for what you love.</p></div><button class="primary" id="createBtn">Create your wiki <span>↗</span></button></section>
+      <section class="content-section latest-section"><div class="section-head"><div><div class="section-kicker">FRESH FROM THE COMMUNITY</div><h2>Recently updated</h2></div></div><div id="recentUpdates" class="updates-list"><div class="loading">Loading recent edits…</div></div></section>
+    </section>
+    <section id="detailView" class="view hidden"></section>
+  </main>
+</div>
+<div class="modal-backdrop" id="modal" aria-hidden="true"><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="dialog-close" id="closeModal" aria-label="Close">×</button><a class="brand dialog-brand" href="#home"><span class="brand-symbol">A</span><span class="brand-word">ATLAS<span>WIKI</span></span></a><div class="dialog-kicker">WELCOME TO YOUR COMMUNITY</div><h2 id="modalTitle">Welcome back</h2><p id="modalCopy">Log in to continue exploring.</p><form id="accountForm"><label id="usernameField" class="hidden">Username<input id="accountUsername" minlength="3" maxlength="24" autocomplete="username" placeholder="Choose a username"></label><label>Email address<input id="accountEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input id="accountPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></label><button class="primary full" id="accountSubmit" type="submit">Log in</button></form><div class="dialog-switch" id="switchAuth">New to AtlasWiki? <button type="button">Create an account</button></div><div class="dialog-legal">By continuing, you agree to help keep AtlasWiki welcoming and useful.</div></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>\n<script src="config.js"></script>\n<script src="app.js"></script>
+</body></html>
